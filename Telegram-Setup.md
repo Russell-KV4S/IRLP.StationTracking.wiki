@@ -1,6 +1,6 @@
 In order to send yourself a message via Telegram you need to do 3 things. Create a bot, get your chat id, start a chat with that bot.
 
-Step 1: Set up your bot
+**Step 1**: Set up your bot
 All Telegram bots have global visibility. This is important when setting the name for your bot. I have several bot, so I name them myusername_botname. This makes it so my bots all have similar names.
 
 In order to set up a bot, you need to start a chat with @botfather. Send the message /newbot and the BotFather will walk you though setting up your new bot. This is what a typical conversation will look like:
@@ -30,13 +30,13 @@ Use this token to access the HTTP API:
 For a description of the Bot API, see this page: https://core.telegram.org/bots/api
 Congratulations, you have created a bot! Make sure you save the access token (i.e. api key)! You will need it to create requests.
 
-Step 2: Get your chat id
+**Step 2**: Get your chat id
 To get your chat id you will need to start a chat with @idbot, and send the message /getid. The chat id will be a number like 394882049.
 
-Step 3: Start chat with your new bot
+**Step 3**: Start chat with your new bot
 This is easy. Just start a new chat with @your_bot_name. This is necessary, though, or your bot will be unable to send messages to you.
 
-Step 4: use your token and destination ID and fill in your application configuration section:
+**Step 4**: use your token and destination ID and fill in your application configuration section:
 <!--Telegram Parameters-->
 <add key="BotToken" value="12345"/>
 <add key="DestinationID" value="1234"/>
