@@ -37,6 +37,5 @@ To get your chat id you will need to start a chat with @idbot, and send the mess
 This is easy. Just start a new chat with @your_bot_name. This is necessary, though, or your bot will be unable to send messages to you.
 
 **Step 4**: use your token and destination ID and fill in your application configuration section:
-<!--Telegram Parameters-->
 <add key="BotToken" value="12345"/>
 <add key="DestinationID" value="1234"/>
